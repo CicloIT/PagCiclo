@@ -50,7 +50,6 @@ export default function Nav({ onGo, direction, onDirection }) {
               onClick={() => onGo(it.id)}
             >
               {t(it.key)}
-              {currentPage === it.id && <span className="nav-link-dot" aria-hidden />}
             </button>
           ))}
         </nav>
@@ -58,8 +57,9 @@ export default function Nav({ onGo, direction, onDirection }) {
         <div className="nav-cta">
           <LanguageSwitcher />
           <ThemeToggle direction={direction} onChange={onDirection} />
-          <a className="btn btn-primary btn-arrow" href="https://wa.me/5493584314857" target="_blank" rel="noopener">
-            {t('nav.cta')}
+          <a className="btn btn-primary nav-cta-btn" href="https://wa.me/5493584314857" target="_blank" rel="noopener">
+            <span>{t('nav.cta')}</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="square" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
           </a>
         </div>
 
@@ -97,9 +97,9 @@ export default function Nav({ onGo, direction, onDirection }) {
           -webkit-backdrop-filter: blur(14px) saturate(160%);
           backdrop-filter: blur(14px) saturate(160%);
           transition: border-color .25s ease, background-color .25s ease;
-          border-bottom: 1px solid transparent;
+          border-bottom: 2px solid rgba(15,22,20,.22);
         }
-        .nav-root[data-scrolled="true"]{ border-bottom-color: var(--border); }
+        .dir-sharp .nav-root{ border-bottom-color: rgba(236,242,240,.18); }
         .dir-sharp .nav-root{ background: color-mix(in srgb, var(--bg) 88%, transparent); }
         .nav-inner{ display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 14px; padding-bottom: 14px; }
         .nav-brand{ display: inline-flex; align-items: center; gap: 9px; padding: 0; background: transparent; border: 0; color: inherit; font-family: inherit; }
@@ -107,16 +107,14 @@ export default function Nav({ onGo, direction, onDirection }) {
         .nav-links{ display: flex; align-items: center; gap: 2px; }
         .nav-link{
           appearance: none; border: 0; background: transparent; color: var(--text-muted);
-          padding: 8px 12px; font-size: 14px; font-weight: 450; border-radius: var(--radius-md);
+          padding: 8px 12px; font-size: 14px; font-weight: 500; border-radius: 0;
+          border-bottom: 2px solid transparent;
           cursor: pointer; position: relative; transition: color .15s ease, background-color .15s ease;
         }
         .nav-link:hover{ color: var(--text); background: var(--bg-tint); }
-        .nav-link.is-active{ color: var(--text); }
-        .nav-link-dot{
-          position: absolute; bottom: 1px; left: 50%; transform: translateX(-50%);
-          width: 4px; height: 4px; border-radius: 999px; background: var(--primary);
-        }
+        .nav-link.is-active{ color: var(--text); border-bottom-color: var(--primary); }
         .nav-cta{ display: flex; gap: 10px; align-items: center; }
+        .nav-cta-btn{ display: inline-flex; align-items: center; justify-content: space-between; gap: 16px; min-width: 150px; padding: 11px 16px; border-radius: 0; font-size: 14px; font-weight: 600; }
         .nav-burger{ display: none; appearance: none; border: 0; background: transparent; flex-direction: column; gap: 4px; padding: 8px; }
         .nav-burger span{ width: 20px; height: 1.5px; background: var(--text); display: block; }
         .nav-mobile{ display: none; }

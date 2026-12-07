@@ -20,8 +20,8 @@
     "semantic_hash": ""
   },
   "src/components/Nav.jsx": {
-    "mtime": 1790339663.2610073,
-    "ast_hash": "9e5f9b4f1776d2aff390193c12b5e2fc",
+    "mtime": 1793211515.6834576,
+    "ast_hash": "9a34cf518c7d8b71b33bbb8e0609f489",
     "semantic_hash": ""
   },
   "src/components/jabali/FeatureCard.jsx": {
@@ -75,13 +75,13 @@
     "semantic_hash": ""
   },
   "src/locales/en.json": {
-    "mtime": 1791294469.9207907,
-    "ast_hash": "434c1cba6efc467b00a33cbd0695447a",
+    "mtime": 1793212067.7223752,
+    "ast_hash": "7f8d9ced316d543099c4ed7d874959f7",
     "semantic_hash": ""
   },
   "src/locales/es.json": {
-    "mtime": 1791294469.7209682,
-    "ast_hash": "e2e67ea9c6df74bcae973256c23789f7",
+    "mtime": 1793212067.713796,
+    "ast_hash": "a2fd80412f5acc7b8f3f14b29321ce8b",
     "semantic_hash": ""
   },
   "src/locales/jabali_en.json": {
@@ -120,8 +120,8 @@
     "semantic_hash": ""
   },
   "src/pages/Home.jsx": {
-    "mtime": 1790345618.5047562,
-    "ast_hash": "2ebb3c207a9b5f2b1951ee318af679d6",
+    "mtime": 1793212067.666832,
+    "ast_hash": "60bca6ac934fbefbf75bc361fbe8e0ae",
     "semantic_hash": ""
   },
   "src/pages/Jabali.jsx": {
@@ -170,8 +170,8 @@
     "semantic_hash": ""
   },
   "vite.config.js": {
-    "mtime": 1778678060.1886318,
-    "ast_hash": "6da2722659549b6f1aad0b95405ac7f7",
+    "mtime": 1793211899.07265,
+    "ast_hash": "0f77b50460e3f29983278e654c3b3e83",
     "semantic_hash": ""
   },
   "Imagenes/llms.txt": {
@@ -185,8 +185,8 @@
     "semantic_hash": ""
   },
   "index.html": {
-    "mtime": 1780428500.4936342,
-    "ast_hash": "d42ea5865e10adb81e820b0c931a467b",
+    "mtime": 1793211515.767565,
+    "ast_hash": "a46e77cfed894225c04c88b1a583519e",
     "semantic_hash": ""
   },
   "lagunita.md": {
@@ -597,6 +597,11 @@
   "Imagenes/InicioStarlink.webp": {
     "mtime": 1790345459.4158642,
     "ast_hash": "5458a7e9f533a78c46ca0ee550e75de5",
+    "semantic_hash": ""
+  },
+  "Bundled Page.html": {
+    "mtime": 1793211100.062637,
+    "ast_hash": "04eb76dc62611133f5d4a31fb646fc57",
     "semantic_hash": ""
   }
 }
