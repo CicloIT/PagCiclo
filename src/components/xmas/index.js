@@ -1,7 +1,8 @@
-// Interruptor único de la decoración navideña. false = sitio normal.
-export const XMAS = true
+// Interruptor de la decoración navideña: ver ./flag.js
+export { XMAS } from './flag'
 
-export { default as Snow } from './Snow'
 export { default as Lights } from './Lights'
 export { default as Hat } from './Hat'
-export { default as Snowflake } from './Snowflake'
+export { default as Tree } from './Tree'
+export { default as Gift } from './Gift'
+export { Deco, Hang, Row } from './Ornaments'

@@ -2,6 +2,7 @@ import { Fragment } from 'react'
 import { Reveal, Eyebrow, Tick } from '../components/ui'
 import { useTranslation } from '../context/TranslationContext'
 import { waLink } from '../lib/whatsapp'
+import { Deco, Hang, Row } from '../components/xmas'
 
 export default function Starlink() {
   const { t } = useTranslation()
@@ -111,6 +112,7 @@ export default function Starlink() {
 
       {/* TWO MODELS */}
       <section className="section">
+        <Row items={['bow', 'ball']} />
         <div className="container">
           <Eyebrow>{t('starlink.models.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '22ch' }}>{t('starlink.models.title')}</h2>
@@ -157,6 +159,7 @@ export default function Starlink() {
 
       {/* PROCESS */}
       <section className="section" id="proceso">
+        <Row items={['gift', 'bell']} />
         <div className="container">
           <Eyebrow>{t('starlink.process.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '20ch' }}>{t('starlink.process.title')}</h2>
@@ -184,6 +187,7 @@ export default function Starlink() {
 
       {/* USE CASES */}
       <section className="section">
+        <Row items={['ball', 'star']} />
         <div className="container">
           <Eyebrow>{t('starlink.cases.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '20ch' }}>{t('starlink.cases.title')}</h2>
@@ -203,7 +207,8 @@ export default function Starlink() {
       {/* CTA */}
       <section className="section">
         <div className="container">
-          <div className="cta-final" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+          <div className="cta-final xm-host" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+            <Deco kind="bow" className="xm-deco xm-deco-cta" />
             <div>
               <h2 className="h-1" style={{ maxWidth: '20ch' }}>{t('starlink.cta.title')}</h2>
               <p className="lede" style={{ marginTop: 16 }}>{t('starlink.cta.lede')}</p>

@@ -1,31 +1,13 @@
 /* ========================================
    CicloIT — decoración navideña (temporal)
-   Solo usa tokens de marca existentes.
-   Para apagar: XMAS = false en ./index.js
+   Usa tokens de marca, salvo las luces: multicolor clásico (rojo, verde, amarillo, azul, naranja).
+   Para apagar: XMAS = false en ./flag.js
    ======================================== */
 
-.dir-sharp { --xm-snow: var(--text); --xm-c3: var(--text); --xm-fur: var(--text); }
-.dir-soft  { --xm-snow: var(--primary); --xm-c3: var(--primary-deep); --xm-fur: #ffffff; }
-
-/* ── nieve ────────────────────────────── */
-.xm-snow {
-  position: fixed; inset: 0; z-index: 90;
-  pointer-events: none; overflow: hidden;
-}
-.xm-flake {
-  position: absolute; top: 0;
-  border-radius: 50%;
-  background: var(--xm-snow);
-  will-change: transform;
-  animation: xm-fall linear infinite;
-}
-@keyframes xm-fall {
-  from { transform: translate3d(0, -6vh, 0); }
-  to   { transform: translate3d(var(--xm-drift, 0px), 106vh, 0); }
-}
-@media (max-width: 720px) {
-  .xm-flake:nth-child(2n) { display: none; }
-}
+.dir-sharp { --xm-fur-line: transparent;
+  --xm-red: #ff3b30; --xm-green: #1fcf5d; --xm-yellow: #ffd21f; --xm-blue: #2f8bff; --xm-orange: #ff8a1f; }
+.dir-soft  { --xm-fur-line: rgba(15,22,20,.35);
+  --xm-red: #e0241b; --xm-green: #12a04a; --xm-yellow: #f2b400; --xm-blue: #1f6fe0; --xm-orange: #f07412; }
 
 /* ── guirnalda de luces ───────────────── */
 .xm-lights {
@@ -42,10 +24,12 @@
 .xm-lights-row { position: absolute; left: 0; top: 0; display: flex; }
 .xm-bulb {
   flex: none; width: 48px; height: 28px; position: relative;
-  color: var(--primary);
+  color: var(--xm-red);
 }
-.xm-bulb:nth-child(3n+2) { color: var(--accent); }
-.xm-bulb:nth-child(3n)   { color: var(--xm-c3); }
+.xm-bulb:nth-child(5n+2) { color: var(--xm-green); }
+.xm-bulb:nth-child(5n+3) { color: var(--xm-yellow); }
+.xm-bulb:nth-child(5n+4) { color: var(--xm-blue); }
+.xm-bulb:nth-child(5n)   { color: var(--xm-orange); }
 /* casquillo */
 .xm-bulb::before {
   content: ''; position: absolute; left: 22px; top: 6px;
@@ -68,28 +52,113 @@
   50%      { opacity: .3; }
 }
 
-/* ── gorro sobre el logo ──────────────── */
+/* ── gorro sobre la T del título ───────── */
 .xm-hat-host { position: relative; }
 .xm-hat {
-  position: absolute; top: -9px; left: -8px;
-  transform: rotate(-16deg); transform-origin: 50% 100%;
+  position: absolute; top: -.17em; left: -.19em;
+  width: .56em; height: .56em;
+  transform: rotate(-33deg); transform-origin: 50% 100%;
   pointer-events: none;
 }
 
-/* ── copos decorativos ────────────────── */
-.xm-ico { flex: none; display: inline-block; vertical-align: middle; }
+/* ── decoración fantasma: árbol + regalos ─ */
 .xm-host { position: relative; }
 .xm-deco {
   position: absolute; pointer-events: none;
-  color: var(--primary); opacity: .1;
-  animation: xm-spin 90s linear infinite;
+  color: var(--primary); opacity: .16;
 }
-.xm-deco-hero { right: 6%; top: 50%; margin-top: -150px; width: 300px; height: 300px; }
-.xm-deco-sec  { right: 32px; top: 56px; width: 96px; height: 96px; opacity: .16; }
-@keyframes xm-spin { to { transform: rotate(360deg); } }
+.xm-tree, .xm-gift { display: block; height: auto; }
+.xm-tilt { transform: rotate(-8deg); transform-origin: 50% 100%; }
+
+/* hero: árbol alto con luces y regalos al pie */
+.xm-scene {
+  right: 9%; bottom: 0; z-index: 0;
+  height: min(90%, 552px); aspect-ratio: 260 / 552;
+  opacity: 1;
+}
+.xm-scene .xm-tree { width: 100%; height: 100%; overflow: visible; }
+.xm-tree-lines { stroke: currentColor; stroke-width: 4; stroke-linejoin: round; opacity: .2; }
+.xm-tree-body  { fill: color-mix(in srgb, currentColor 22%, transparent); }
+.xm-tree-bulb {
+  fill: currentColor;
+  filter: drop-shadow(0 0 5px currentColor);
+  animation: xm-twinkle 2.8s ease-in-out infinite;
+}
+.xm-tree-star {
+  fill: var(--xm-yellow);
+  filter: drop-shadow(0 0 8px var(--xm-yellow));
+  animation: xm-star 3.4s ease-in-out infinite;
+}
+@keyframes xm-star {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: .6; }
+}
+.xm-scene .xm-gift { position: absolute; bottom: 0; opacity: .14; }
+.xm-gift-a { right: 104%; width: 36%; }
+.xm-gift-b { left: 60%; width: 13%; }
+.xm-gift-c { left: 105%; width: 25%; transform: rotate(7deg); transform-origin: 50% 100%; }
+.xm-gift-d { right: 147%; width: 22%; }
+.xm-scene .xm-gift-e { right: 111%; bottom: 16.4%; width: 21%; transform: rotate(-7deg); transform-origin: 50% 100%; }
+
+/* adornos sueltos (regalo, moño, campana, bola, estrella) */
+.xm-orn { display: block; height: auto; }
+.xm-ico { flex: none; width: 15px; }
+
+/* resto de las páginas: adornos colgando en el hero */
+.xm-hang {
+  top: 0; right: max(32px, calc(50% - 568px));
+  display: flex; align-items: flex-start; gap: 30px;
+}
+.xm-hang-item {
+  display: block; padding-top: var(--xm-len);
+  background: linear-gradient(currentColor, currentColor) 50% 0 / 2px var(--xm-len) no-repeat;
+  transform-origin: 50% 0;
+  animation: xm-sway 5s ease-in-out infinite;
+}
+.xm-hang-item:nth-child(2n) { animation-duration: 6.5s; }
+.xm-hang-item .xm-orn { width: 100%; }
+@keyframes xm-sway {
+  0%, 100% { transform: rotate(-3deg); }
+  50%      { transform: rotate(3deg); }
+}
+
+/* resto de las páginas: grupito en la esquina de cada sección */
+.xm-row {
+  top: var(--pad-section, 96px); right: max(32px, calc(50% - 568px));
+  display: flex; align-items: flex-end; gap: 14px;
+}
+.section-tight > .xm-row { top: calc(var(--pad-section, 96px) * .6); }
+.xm-row .xm-orn { width: 56px; }
+.xm-row .xm-orn + .xm-orn { width: 38px; }
+
+/* moño sobre el borde de los bloques de cierre */
+.xm-deco-cta { top: -52px; right: 48px; width: 56px; opacity: .22; }
+
+/* secciones del home */
+.xm-deco-head { right: 32px; top: 32px; width: 72px; }
+.xm-deco-head2 { right: 114px; top: 64px; width: 38px; }
+.xm-deco-mid  { left: 56%; bottom: 56px; width: 68px; }
+.xm-deco-mid2 { left: calc(56% + 80px); bottom: 56px; width: 40px; }
+.xm-deco-sec  { right: 32px; top: 56px; width: 96px; }
+.xm-deco-sec2 { right: 144px; top: 102px; width: 48px; }
+
 @media (max-width: 900px) {
-  .xm-deco-hero { right: -80px; top: 24px; margin-top: 0; width: 200px; height: 200px; opacity: .07; }
-  .xm-deco-sec { display: none; }
+  .xm-scene { right: -36px; height: 72%; opacity: .4; }
+  .xm-deco-head, .xm-deco-head2, .xm-deco-mid, .xm-deco-mid2, .xm-deco-sec, .xm-deco-sec2 { display: none; }
+  .xm-row { display: none; }
+  .xm-hang { right: 12px; gap: 18px; opacity: .1; transform: scale(.75); transform-origin: 100% 0; }
+  .xm-deco-cta { right: 24px; width: 44px; top: -41px; }
+}
+
+/* ── tema claro: el verde fantasma necesita más presencia ── */
+.dir-soft .xm-deco { color: var(--primary-deep); opacity: .32; }
+.dir-soft .xm-scene { opacity: 1; }
+.dir-soft .xm-tree-lines { opacity: .42; }
+.dir-soft .xm-scene .xm-gift { opacity: .32; }
+.dir-soft .xm-deco-cta { opacity: .45; }
+@media (max-width: 900px) {
+  .dir-soft .xm-scene { opacity: .45; }
+  .dir-soft .xm-hang { opacity: .2; }
 }
 
 /* ── saludo ───────────────────────────── */
@@ -100,6 +169,5 @@
 
 /* ── reduced motion ───────────────────── */
 @media (prefers-reduced-motion: reduce) {
-  .xm-snow { display: none; }
-  .xm-bulb::after, .xm-deco { animation: none; }
+  .xm-bulb::after, .xm-tree-bulb, .xm-tree-star, .xm-hang-item { animation: none; }
 }

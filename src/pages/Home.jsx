@@ -1,7 +1,7 @@
 import { Reveal } from '../components/ui'
 import { useTranslation } from '../context/TranslationContext'
 import { WA, waLink } from '../lib/whatsapp'
-import { XMAS, Snowflake } from '../components/xmas'
+import { XMAS, Hat, Tree, Gift, Deco } from '../components/xmas'
 
 const MAPS_SEARCH = 'https://www.google.com/maps/search/?api=1&query=Arturo+M.+Bas+1227,+R%C3%ADo+Cuarto,+C%C3%B3rdoba'
 const MAPS_DIR = 'https://www.google.com/maps/dir/?api=1&destination=Arturo+M.+Bas+1227,+R%C3%ADo+Cuarto,+C%C3%B3rdoba'
@@ -50,6 +50,7 @@ const ICON_GAMEPAD = <Svg size={28} sw={1.75}><path d="M6 11h4M8 9v4M15 12h.01M1
 
 export default function Home({ onGo }) {
   const { t } = useTranslation()
+  const heroBefore = t('home.hero.title.before')
 
   const services = [
     { n: '01', icon: ICON_WRENCH, title: t('home.svc.01.title'), desc: t('home.svc.01.desc'), tags: [t('home.svc.01.t1'), t('home.svc.01.t2'), t('home.svc.01.t3')] },
@@ -92,15 +93,24 @@ export default function Home({ onGo }) {
       {/* HERO */}
       <section className="section hero" style={{ paddingTop: 'calc(var(--pad-section) * .7)', overflow: 'hidden' }}>
         <div className="hero-glow" aria-hidden="true" />
-        {XMAS && <Snowflake className="xm-deco xm-deco-hero" sw={0.6} />}
+        {XMAS && (
+          <div className="xm-deco xm-scene" aria-hidden="true">
+            <Tree />
+            <Gift className="xm-gift-a" />
+            <Gift className="xm-gift-b" />
+            <Gift className="xm-gift-c" />
+            <Gift className="xm-gift-d" />
+            <Gift className="xm-gift-e" />
+          </div>
+        )}
         <div className="container" style={{ position: 'relative', zIndex: 1 }}>
           <Reveal>
-            <div className="badge"><span className="dot" />{t(XMAS ? 'home.badge.xmas' : 'home.badge')}{XMAS && <Snowflake size={12} />}</div>
+            <div className="badge"><span className="dot" />{t(XMAS ? 'home.badge.xmas' : 'home.badge')}</div>
           </Reveal>
 
           <Reveal delay={80}>
             <h1 className="h-display" style={{ marginTop: 24, maxWidth: '14ch' }}>
-              {t('home.hero.title.before')}<span style={{ color: 'var(--primary)' }}>{t('home.hero.title.highlight')}</span><br/>{t('home.hero.title.after')}
+              {XMAS ? <><span className="xm-hat-host">{heroBefore[0]}<Hat /></span>{heroBefore.slice(1)}</> : heroBefore}<span style={{ color: 'var(--primary)' }}>{t('home.hero.title.highlight')}</span><br/>{t('home.hero.title.after')}
             </h1>
           </Reveal>
 
@@ -127,7 +137,9 @@ export default function Home({ onGo }) {
 
           {/* SERVICIOS */}
           <section id="servicios" className="hm-sec">
-            <div className="hm-head">
+            <div className="hm-head xm-host">
+              {XMAS && <Gift className="xm-deco xm-deco-mid" />}
+              <Deco kind="star" className="xm-deco xm-deco-mid2" />
               <div className="hm-head-txt">
                 <div className="hm-eyebrow">{t('home.svc.eyebrow')}</div>
                 <h2 className="hm-h2" style={{ maxWidth: '18ch' }}>{t('home.svc.title')}</h2>
@@ -157,7 +169,9 @@ export default function Home({ onGo }) {
 
           {/* PLANES */}
           <section id="planes" className="hm-sec">
-            <div className="hm-head">
+            <div className="hm-head xm-host">
+              {XMAS && <Gift className="xm-deco xm-deco-head" />}
+              <Deco kind="bell" className="xm-deco xm-deco-head2" />
               <div className="hm-head-txt">
                 <div className="hm-eyebrow">{t('home.planes.eyebrow')}</div>
                 <h2 className="hm-h2" style={{ maxWidth: '16ch' }}>{t('home.planes.title')}</h2>
@@ -236,7 +250,9 @@ export default function Home({ onGo }) {
           {/* LORAWAN */}
           <section id="lorawan" className="hm-sec hm-boxed hm-split">
             <div className="hm-lr-main">
-              <div className="hm-pad hm-stack">
+              <div className="hm-pad hm-stack xm-host">
+                <Deco kind="ball" className="xm-deco xm-deco-head" />
+                <Deco kind="bow" className="xm-deco xm-deco-head2" />
                 <div className="hm-eyebrow">{t('home.lora.eyebrow')}</div>
                 <h2 className="hm-h2" style={{ maxWidth: '18ch' }}>{t('home.lora.title')}</h2>
                 <p className="hm-muted" style={{ fontSize: 17, maxWidth: '54ch' }}>{t('home.lora.lede')}</p>
@@ -266,7 +282,8 @@ export default function Home({ onGo }) {
           {/* TESTIMONIOS */}
           <section className="hm-sec">
             <div className="hm-pad hm-stack xm-host" style={{ gap: 16 }}>
-              {XMAS && <Snowflake className="xm-deco xm-deco-sec" sw={1} />}
+              {XMAS && <Gift className="xm-deco xm-deco-sec" />}
+              <Deco kind="bow" className="xm-deco xm-deco-sec2" />
               <div className="hm-eyebrow">{t('home.test.eyebrow')}</div>
               <h2 className="hm-h2" style={{ maxWidth: '20ch' }}>{t('home.test.title')}</h2>
             </div>
@@ -289,7 +306,9 @@ export default function Home({ onGo }) {
           {/* CONTACTO / UBICACIÓN */}
           <section id="contacto" className="hm-sec hm-boxed hm-split">
             <div className="hm-ct-main">
-              <div className="hm-pad hm-stack">
+              <div className="hm-pad hm-stack xm-host">
+                {XMAS && <Gift className="xm-deco xm-deco-head" />}
+                <Deco kind="bell" className="xm-deco xm-deco-head2" />
                 <div className="hm-eyebrow">{t('home.cta.eyebrow')}</div>
                 <h2 className="hm-h2" style={{ maxWidth: '14ch' }}>{t('home.cta.title')}</h2>
                 <p className="hm-muted" style={{ fontSize: 17, maxWidth: '44ch' }}>{t('home.cta.lede')}</p>

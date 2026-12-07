@@ -1,6 +1,7 @@
 import { Reveal, Eyebrow, Tick, Arrow } from '../components/ui'
 import { useTranslation } from '../context/TranslationContext'
 import { waLink } from '../lib/whatsapp'
+import { Deco, Hang, Row } from '../components/xmas'
 
 export default function Servicios({ onGo }) {
   const { t } = useTranslation()
@@ -101,6 +102,7 @@ export default function Servicios({ onGo }) {
 
       {/* HERO */}
       <section className="section section-tight" style={{ paddingTop: 'calc(var(--pad-section) * .6)' }}>
+        <Hang />
         <div className="container">
           <Eyebrow>{t('svc.page.eyebrow')}</Eyebrow>
           <h1 className="h-display" style={{ marginTop: 16, maxWidth: '16ch' }}>
@@ -255,7 +257,8 @@ export default function Servicios({ onGo }) {
       {/* CTA */}
       <section className="section">
         <div className="container">
-          <div className="cta-band" style={{ border: '1px solid var(--border-strong)', borderRadius: 'var(--radius-xl)', padding: '56px', display: 'flex', gap: 48, alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap' }}>
+          <div className="cta-band xm-host" style={{ border: '1px solid var(--border-strong)', borderRadius: 'var(--radius-xl)', padding: '56px', display: 'flex', gap: 48, alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap' }}>
+            <Deco kind="bow" className="xm-deco xm-deco-cta" />
             <div>
               <Eyebrow>{t('svc.cta.eyebrow')}</Eyebrow>
               <h2 className="h-1" style={{ marginTop: 12, maxWidth: '22ch' }}>{t('svc.cta.title')}</h2>

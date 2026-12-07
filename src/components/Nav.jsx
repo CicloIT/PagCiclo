@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom'
 import { useTranslation } from '../context/TranslationContext'
 import LanguageSwitcher from './LanguageSwitcher'
 import ThemeToggle from './ThemeToggle'
-import { XMAS, Lights, Hat } from './xmas'
+import { XMAS, Lights } from './xmas'
 
 const NAV_KEYS = [
   { id: 'home', key: 'nav.home' },
@@ -39,9 +39,8 @@ export default function Nav({ onGo, direction, onDirection }) {
   return (
     <header className="nav-root" data-scrolled={scrolled}>
       <div className="container nav-inner">
-        <button className="nav-brand xm-hat-host" onClick={() => onGo('home')} aria-label="Ir a inicio">
+        <button className="nav-brand" onClick={() => onGo('home')} aria-label="Ir a inicio">
           <img src="/icono.webp" alt="CicloIT" style={{ height: 28, width: 'auto', display: 'block' }} />
-          {XMAS && <Hat />}
         </button>
 
         <nav className="nav-links" aria-label="Principal">

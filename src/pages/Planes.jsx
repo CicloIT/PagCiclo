@@ -3,6 +3,7 @@ import { Reveal, Eyebrow, Tick, Arrow } from '../components/ui'
 import { useTranslation } from '../context/TranslationContext'
 
 import { waLink } from '../lib/whatsapp'
+import { Deco, Hang, Row } from '../components/xmas'
 
 export default function Planes() {
   const { t } = useTranslation()
@@ -104,6 +105,7 @@ export default function Planes() {
 
       {/* HERO */}
       <section className="section section-tight" style={{ paddingTop: 'calc(var(--pad-section) * .6)' }}>
+        <Hang />
         <div className="container">
           <Eyebrow>{t('planes.eyebrow')}</Eyebrow>
           <h1 className="h-display" style={{ marginTop: 16, maxWidth: '14ch' }}>
@@ -175,6 +177,7 @@ export default function Planes() {
 
       {/* COMPARATIVE TABLE */}
       <section className="section">
+        <Row items={['bell', 'bow']} />
         <div className="container">
           <Eyebrow>{t('planes.cmp.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14 }}>{t('planes.cmp.title')}</h2>
@@ -236,6 +239,7 @@ export default function Planes() {
 
       {/* HOW TO CHOOSE */}
       <section className="section section-tight">
+        <Row items={['gift', 'ball']} />
         <div className="container">
           <Eyebrow>{t('planes.how.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '24ch' }}>{t('planes.how.title')}</h2>
@@ -258,6 +262,7 @@ export default function Planes() {
 
       {/* FAQ */}
       <section className="section section-tight">
+        <Row items={['star', 'gift']} />
         <div className="container">
           <Eyebrow>{t('planes.faq.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14 }}>{t('planes.faq.title')}</h2>
@@ -287,7 +292,8 @@ export default function Planes() {
       {/* CTA */}
       <section className="section">
         <div className="container">
-          <div className="cta-final" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+          <div className="cta-final xm-host" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+            <Deco kind="bow" className="xm-deco xm-deco-cta" />
             <div>
               <h2 className="h-1" style={{ maxWidth: '20ch' }}>{t('planes.cta.title')}</h2>
               <p className="lede" style={{ marginTop: 16 }}>{t('planes.cta.lede')}</p>

@@ -1,6 +1,7 @@
 import { Reveal, Eyebrow, Stat, Tick } from '../components/ui'
 import { useTranslation } from '../context/TranslationContext'
 import { waLink } from '../lib/whatsapp'
+import { Deco, Hang, Row } from '../components/xmas'
 
 export default function Nosotros() {
   const { t } = useTranslation()
@@ -67,6 +68,7 @@ export default function Nosotros() {
 
       {/* HERO */}
       <section className="section section-tight" style={{ paddingTop: 'calc(var(--pad-section) * .55)' }}>
+        <Hang />
         <div className="container">
           <Eyebrow>{t('nosotros.eyebrow')}</Eyebrow>
           <h1 className="h-display" style={{ marginTop: 16, maxWidth: '16ch' }}>
@@ -127,6 +129,7 @@ export default function Nosotros() {
 
       {/* CASE STUDIES */}
       <section className="section">
+        <Row items={['star', 'gift']} />
         <div className="container">
           <Eyebrow>{t('nosotros.cases.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '20ch' }}>{t('nosotros.cases.title')}</h2>
@@ -169,6 +172,7 @@ export default function Nosotros() {
 
       {/* TESTIMONIALS */}
       <section className="section">
+        <Row items={['bow', 'ball']} />
         <div className="container">
           <Eyebrow>{t('nosotros.test.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14 }}>{t('nosotros.test.title')}</h2>
@@ -201,6 +205,7 @@ export default function Nosotros() {
 
       {/* TEAM */}
       <section className="section section-tight">
+        <Row items={['gift', 'bell']} />
         <div className="container">
           <Eyebrow>{t('nosotros.team.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '20ch' }}>{t('nosotros.team.title')}</h2>
@@ -229,7 +234,8 @@ export default function Nosotros() {
       {/* CTA */}
       <section className="section">
         <div className="container">
-          <div className="cta-final" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+          <div className="cta-final xm-host" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+            <Deco kind="bow" className="xm-deco xm-deco-cta" />
             <div>
               <h2 className="h-1" style={{ maxWidth: '20ch' }}>{t('nosotros.cta.title')}</h2>
               <p className="lede" style={{ marginTop: 16 }}>{t('nosotros.cta.lede')}</p>

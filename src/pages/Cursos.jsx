@@ -1,6 +1,7 @@
 import { Reveal, Eyebrow } from '../components/ui'
 import { useTranslation } from '../context/TranslationContext'
 import { waLink } from '../lib/whatsapp'
+import { Deco, Hang, Row } from '../components/xmas'
 
 export default function Cursos() {
   const { t } = useTranslation()
@@ -33,6 +34,7 @@ export default function Cursos() {
 
       {/* HERO */}
       <section className="section section-tight" style={{ paddingTop: 'calc(var(--pad-section) * .55)' }}>
+        <Hang />
         <div className="container">
           <Eyebrow>{t('cursos.eyebrow')}</Eyebrow>
           <h1 className="h-display" style={{ marginTop: 16, maxWidth: '16ch' }}>
@@ -50,6 +52,7 @@ export default function Cursos() {
 
       {/* CATALOG */}
       <section className="section">
+        <Row items={['ball', 'star']} />
         <div className="container">
           <Eyebrow>{t('cursos.catalog.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14 }}>{t('cursos.catalog.title')}</h2>
@@ -86,6 +89,7 @@ export default function Cursos() {
 
       {/* HOW IT WORKS */}
       <section className="section section-tight">
+        <Row items={['bell', 'bow']} />
         <div className="container">
           <Eyebrow>{t('cursos.how.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '20ch' }}>{t('cursos.how.title')}</h2>
@@ -104,7 +108,8 @@ export default function Cursos() {
       {/* CTA */}
       <section className="section">
         <div className="container">
-          <div className="cta-final" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+          <div className="cta-final xm-host" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+            <Deco kind="bow" className="xm-deco xm-deco-cta" />
             <div>
               <h2 className="h-1" style={{ maxWidth: '20ch' }}>{t('cursos.cta.title')}</h2>
               <p className="lede" style={{ marginTop: 16 }}>{t('cursos.cta.lede')}</p>

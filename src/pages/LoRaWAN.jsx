@@ -1,6 +1,7 @@
 import { Reveal, Eyebrow, Tick } from '../components/ui'
 import { useTranslation } from '../context/TranslationContext'
 import { waLink } from '../lib/whatsapp'
+import { Deco, Hang, Row } from '../components/xmas'
 
 export default function LoRaWAN({ onGo }) {
   const { t } = useTranslation()
@@ -61,6 +62,7 @@ export default function LoRaWAN({ onGo }) {
 
       {/* WHY LORAWAN */}
       <section className="section section-tight">
+        <Row items={['bell', 'bow']} />
         <div className="container">
           <Eyebrow>{t('lorawan.why.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '20ch' }}>{t('lorawan.why.title')}</h2>
@@ -83,6 +85,7 @@ export default function LoRaWAN({ onGo }) {
 
       {/* APPLICATIONS */}
       <section className="section">
+        <Row items={['gift', 'ball']} />
         <div className="container">
           <Eyebrow>{t('lorawan.apps.eyebrow')}</Eyebrow>
           <h2 className="h-1" style={{ marginTop: 14, maxWidth: '20ch' }}>{t('lorawan.apps.title')}</h2>
@@ -143,7 +146,8 @@ export default function LoRaWAN({ onGo }) {
       {/* CTA */}
       <section className="section">
         <div className="container">
-          <div className="cta-final" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+          <div className="cta-final xm-host" style={{ borderRadius: 'var(--radius-xl)', padding: '56px', display: 'grid', gridTemplateColumns: '1.4fr auto', gap: 48, alignItems: 'center' }}>
+            <Deco kind="bow" className="xm-deco xm-deco-cta" />
             <div>
               <h2 className="h-1" style={{ maxWidth: '22ch' }}>{t('lorawan.cta.title')}</h2>
               <p className="lede" style={{ marginTop: 16 }}>{t('lorawan.cta.lede')}</p>

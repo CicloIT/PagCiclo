@@ -5,13 +5,13 @@
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1796647617.391401,
-    "ast_hash": "25231f290756f74bc9c59d201d5bcc98",
+    "mtime": 1796649162.8269684,
+    "ast_hash": "a3170cfa2b31a5618befe5345e7d4fd1",
     "semantic_hash": ""
   },
   "src/components/Footer.jsx": {
-    "mtime": 1796647618.7183511,
-    "ast_hash": "404afe8367cc720a5d9651e4ff7232e4",
+    "mtime": 1796649935.0827212,
+    "ast_hash": "45ef69317cbc3621a6eda658da0bcca6",
     "semantic_hash": ""
   },
   "src/components/LanguageSwitcher.jsx": {
@@ -20,8 +20,8 @@
     "semantic_hash": ""
   },
   "src/components/Nav.jsx": {
-    "mtime": 1796647617.889462,
-    "ast_hash": "d7d3e4d4681d4d839f83479d9c14fec1",
+    "mtime": 1796649162.840176,
+    "ast_hash": "6bf02693e68e8fa82b5bcc7733c1d81a",
     "semantic_hash": ""
   },
   "src/components/jabali/FeatureCard.jsx": {
@@ -75,13 +75,13 @@
     "semantic_hash": ""
   },
   "src/locales/en.json": {
-    "mtime": 1796647619.0797818,
-    "ast_hash": "79efcef789d394fdefdf005406021a70",
+    "mtime": 1796647736.0585294,
+    "ast_hash": "f7c87a2589a636d5e6f312d0515de05d",
     "semantic_hash": ""
   },
   "src/locales/es.json": {
-    "mtime": 1796647618.8990202,
-    "ast_hash": "8d9b86a08c28d0a2879a76913c530a3b",
+    "mtime": 1796647736.0585294,
+    "ast_hash": "d82adfa59c32ad79640269b4ad07829c",
     "semantic_hash": ""
   },
   "src/locales/jabali_en.json": {
@@ -105,8 +105,8 @@
     "semantic_hash": ""
   },
   "src/main.jsx": {
-    "mtime": 1796647617.0194912,
-    "ast_hash": "d05d8d02128c87aee8c92b732e54d325",
+    "mtime": 1796647736.0585294,
+    "ast_hash": "2be6b3a34441042b75b6163355263bfa",
     "semantic_hash": ""
   },
   "src/pages/Contacto.jsx": {
@@ -115,13 +115,13 @@
     "semantic_hash": ""
   },
   "src/pages/Cursos.jsx": {
-    "mtime": 1790339026.8535063,
-    "ast_hash": "021fbf6afca7b68daaa0d0d4eeb4d310",
+    "mtime": 1796649935.0785668,
+    "ast_hash": "078aaa700b75d3967ba402410bfe6fb5",
     "semantic_hash": ""
   },
   "src/pages/Home.jsx": {
-    "mtime": 1796647618.4022205,
-    "ast_hash": "bd004ffeb66e5dd612f1f98975caa592",
+    "mtime": 1796649935.0817125,
+    "ast_hash": "42bcb2ea321aa25dc5b55aa866c9a499",
     "semantic_hash": ""
   },
   "src/pages/Jabali.jsx": {
@@ -135,18 +135,18 @@
     "semantic_hash": ""
   },
   "src/pages/LoRaWAN.jsx": {
-    "mtime": 1790339011.9544387,
-    "ast_hash": "3053d871f7f3c6b674406bf8488ca197",
+    "mtime": 1796649935.0754297,
+    "ast_hash": "155721960ef95fc7ecfc26e8d400afa7",
     "semantic_hash": ""
   },
   "src/pages/Nosotros.jsx": {
-    "mtime": 1790339026.8689969,
-    "ast_hash": "1a0fe3e35bc993af7b9cc92f53a9eb30",
+    "mtime": 1796649935.0785668,
+    "ast_hash": "76a08e0a66b561d952503ee40b98a47b",
     "semantic_hash": ""
   },
   "src/pages/Planes.jsx": {
-    "mtime": 1790339011.9523506,
-    "ast_hash": "fd58b57a5173fd077a1cac4748c537f3",
+    "mtime": 1796649935.0724294,
+    "ast_hash": "a2c18c403fa782e9163eb3f89133aa8d",
     "semantic_hash": ""
   },
   "src/pages/Privacidad.jsx": {
@@ -155,13 +155,13 @@
     "semantic_hash": ""
   },
   "src/pages/Servicios.jsx": {
-    "mtime": 1791294509.2185235,
-    "ast_hash": "ff8d7e5be91e35d338bd1eb5332ceddf",
+    "mtime": 1796649935.0699117,
+    "ast_hash": "6e376983fceb34c5f296f423477dbfe9",
     "semantic_hash": ""
   },
   "src/pages/Starlink.jsx": {
-    "mtime": 1790339026.884738,
-    "ast_hash": "bf697570135b8a5ea7bc68d36ca26921",
+    "mtime": 1796649935.07343,
+    "ast_hash": "a5491aa72c99f0a97edbd800983301df",
     "semantic_hash": ""
   },
   "src/pages/Terminos.jsx": {
@@ -600,28 +600,38 @@
     "semantic_hash": ""
   },
   "src/components/xmas/Hat.jsx": {
-    "mtime": 1796647616.4433026,
-    "ast_hash": "3018ceed51b1fd3b8492f5f2713be8d1",
+    "mtime": 1796649310.817381,
+    "ast_hash": "a6a0346c2280c3f3eb9201964c6edb3e",
     "semantic_hash": ""
   },
   "src/components/xmas/Lights.jsx": {
-    "mtime": 1796647616.2465296,
-    "ast_hash": "c9b81b4f5e833dfb685c34d8b24722da",
-    "semantic_hash": ""
-  },
-  "src/components/xmas/Snow.jsx": {
-    "mtime": 1796647616.0492587,
-    "ast_hash": "d7b2abb367f0b56c344ec812ec299e6c",
-    "semantic_hash": ""
-  },
-  "src/components/xmas/Snowflake.jsx": {
-    "mtime": 1796647616.6190562,
-    "ast_hash": "2ca421e064cc1bb1233c5a1b9ace8636",
+    "mtime": 1796647736.0585294,
+    "ast_hash": "af087d0005260dc826bb5aa9848d505d",
     "semantic_hash": ""
   },
   "src/components/xmas/index.js": {
-    "mtime": 1796647616.8124871,
-    "ast_hash": "4a1b1f2e8740958114c8b0ff21f9ff40",
+    "mtime": 1796649934.9255924,
+    "ast_hash": "42be0a2964bf5e4bf11797c7411acb8a",
+    "semantic_hash": ""
+  },
+  "src/components/xmas/Tree.jsx": {
+    "mtime": 1796649512.0284238,
+    "ast_hash": "0a307ea1081cd94e188da26231453573",
+    "semantic_hash": ""
+  },
+  "src/components/xmas/Gift.jsx": {
+    "mtime": 1796649303.1915503,
+    "ast_hash": "aad2d46af4e4db8cee78260bd00f900e",
+    "semantic_hash": ""
+  },
+  "src/components/xmas/Ornaments.jsx": {
+    "mtime": 1796649934.961914,
+    "ast_hash": "6a61f3d45ab44221443c23d038595110",
+    "semantic_hash": ""
+  },
+  "src/components/xmas/flag.js": {
+    "mtime": 1796654524.524045,
+    "ast_hash": "d23cdd502f8c9a1c452bb5a5864017e2",
     "semantic_hash": ""
   }
 }
