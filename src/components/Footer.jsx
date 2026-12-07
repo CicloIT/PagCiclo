@@ -1,6 +1,7 @@
 import { CicloMark } from './ui'
 import { NAV_ITEMS } from './Nav'
 import { useTranslation } from '../context/TranslationContext'
+import { XMAS, Snowflake } from './xmas'
 
 export default function Footer({ onGo }) {
   const { t } = useTranslation()
@@ -17,6 +18,7 @@ export default function Footer({ onGo }) {
             <p className="muted" style={{ maxWidth: '32ch', fontSize: 14 }}>
               {t('footer.tagline')}
             </p>
+            {XMAS && <p className="mono xm-greet"><Snowflake size={13} />{t('footer.xmas')}</p>}
             <div style={{ display: 'flex', gap: 8, marginTop: 20 }}>
               <a className="footer-social" href="https://www.linkedin.com/company/ciclo-it" target="_blank" rel="noopener" aria-label="LinkedIn">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

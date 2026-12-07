@@ -15,6 +15,7 @@ import Jabali from './pages/Jabali'
 import Lagunita from './pages/Lagunita'
 import Privacidad from './pages/Privacidad'
 import Terminos from './pages/Terminos'
+import { XMAS, Snow } from './components/xmas'
 
 function AppInner() {
   const navigate = useNavigate()
@@ -38,6 +39,7 @@ function AppInner() {
 
   return (
     <div className="app">
+      {XMAS && !isJabali && !isLagunita && <Snow />}
       {!isJabali && !isLagunita && <Nav onGo={go} direction={direction} onDirection={setDirection} />}
       <Routes>
         <Route path="/" element={<Home onGo={go} />} />

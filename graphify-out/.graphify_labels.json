@@ -7,5 +7,9 @@
   "5": "Nav.jsx",
   "6": "lagunita.md",
   "7": "vite.config.js",
-  "10": "Home.jsx"
+  "8": "Lagunita.jsx",
+  "9": "TranslationContext.jsx",
+  "10": "Home.jsx",
+  "11": "ProjectSection.jsx",
+  "12": "LanguageSwitcher.jsx"
 }

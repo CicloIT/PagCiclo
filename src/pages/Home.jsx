@@ -1,6 +1,7 @@
 import { Reveal } from '../components/ui'
 import { useTranslation } from '../context/TranslationContext'
 import { WA, waLink } from '../lib/whatsapp'
+import { XMAS, Snowflake } from '../components/xmas'
 
 const MAPS_SEARCH = 'https://www.google.com/maps/search/?api=1&query=Arturo+M.+Bas+1227,+R%C3%ADo+Cuarto,+C%C3%B3rdoba'
 const MAPS_DIR = 'https://www.google.com/maps/dir/?api=1&destination=Arturo+M.+Bas+1227,+R%C3%ADo+Cuarto,+C%C3%B3rdoba'
@@ -91,9 +92,10 @@ export default function Home({ onGo }) {
       {/* HERO */}
       <section className="section hero" style={{ paddingTop: 'calc(var(--pad-section) * .7)', overflow: 'hidden' }}>
         <div className="hero-glow" aria-hidden="true" />
+        {XMAS && <Snowflake className="xm-deco xm-deco-hero" sw={0.6} />}
         <div className="container" style={{ position: 'relative', zIndex: 1 }}>
           <Reveal>
-            <div className="badge"><span className="dot" />{t('home.badge')}</div>
+            <div className="badge"><span className="dot" />{t(XMAS ? 'home.badge.xmas' : 'home.badge')}{XMAS && <Snowflake size={12} />}</div>
           </Reveal>
 
           <Reveal delay={80}>
@@ -263,7 +265,8 @@ export default function Home({ onGo }) {
 
           {/* TESTIMONIOS */}
           <section className="hm-sec">
-            <div className="hm-pad hm-stack" style={{ gap: 16 }}>
+            <div className="hm-pad hm-stack xm-host" style={{ gap: 16 }}>
+              {XMAS && <Snowflake className="xm-deco xm-deco-sec" sw={1} />}
               <div className="hm-eyebrow">{t('home.test.eyebrow')}</div>
               <h2 className="hm-h2" style={{ maxWidth: '20ch' }}>{t('home.test.title')}</h2>
             </div>

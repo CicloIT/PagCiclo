@@ -5,13 +5,13 @@
     "semantic_hash": ""
   },
   "src/App.jsx": {
-    "mtime": 1790339663.2610073,
-    "ast_hash": "dbecc13c344052513c9f48e80ccd71cb",
+    "mtime": 1796647617.391401,
+    "ast_hash": "25231f290756f74bc9c59d201d5bcc98",
     "semantic_hash": ""
   },
   "src/components/Footer.jsx": {
-    "mtime": 1789391017.410252,
-    "ast_hash": "2bdc287e4105d40f3ec97aa62c49aff5",
+    "mtime": 1796647618.7183511,
+    "ast_hash": "404afe8367cc720a5d9651e4ff7232e4",
     "semantic_hash": ""
   },
   "src/components/LanguageSwitcher.jsx": {
@@ -20,8 +20,8 @@
     "semantic_hash": ""
   },
   "src/components/Nav.jsx": {
-    "mtime": 1793211515.6834576,
-    "ast_hash": "9a34cf518c7d8b71b33bbb8e0609f489",
+    "mtime": 1796647617.889462,
+    "ast_hash": "d7d3e4d4681d4d839f83479d9c14fec1",
     "semantic_hash": ""
   },
   "src/components/jabali/FeatureCard.jsx": {
@@ -75,13 +75,13 @@
     "semantic_hash": ""
   },
   "src/locales/en.json": {
-    "mtime": 1793212067.7223752,
-    "ast_hash": "7f8d9ced316d543099c4ed7d874959f7",
+    "mtime": 1796647619.0797818,
+    "ast_hash": "79efcef789d394fdefdf005406021a70",
     "semantic_hash": ""
   },
   "src/locales/es.json": {
-    "mtime": 1793212067.713796,
-    "ast_hash": "a2fd80412f5acc7b8f3f14b29321ce8b",
+    "mtime": 1796647618.8990202,
+    "ast_hash": "8d9b86a08c28d0a2879a76913c530a3b",
     "semantic_hash": ""
   },
   "src/locales/jabali_en.json": {
@@ -105,8 +105,8 @@
     "semantic_hash": ""
   },
   "src/main.jsx": {
-    "mtime": 1778678065.9222603,
-    "ast_hash": "e13723e2574429d9a6d849727e3ff695",
+    "mtime": 1796647617.0194912,
+    "ast_hash": "d05d8d02128c87aee8c92b732e54d325",
     "semantic_hash": ""
   },
   "src/pages/Contacto.jsx": {
@@ -120,8 +120,8 @@
     "semantic_hash": ""
   },
   "src/pages/Home.jsx": {
-    "mtime": 1793212067.666832,
-    "ast_hash": "60bca6ac934fbefbf75bc361fbe8e0ae",
+    "mtime": 1796647618.4022205,
+    "ast_hash": "bd004ffeb66e5dd612f1f98975caa592",
     "semantic_hash": ""
   },
   "src/pages/Jabali.jsx": {
@@ -599,9 +599,29 @@
     "ast_hash": "5458a7e9f533a78c46ca0ee550e75de5",
     "semantic_hash": ""
   },
-  "Bundled Page.html": {
-    "mtime": 1793211100.062637,
-    "ast_hash": "04eb76dc62611133f5d4a31fb646fc57",
+  "src/components/xmas/Hat.jsx": {
+    "mtime": 1796647616.4433026,
+    "ast_hash": "3018ceed51b1fd3b8492f5f2713be8d1",
+    "semantic_hash": ""
+  },
+  "src/components/xmas/Lights.jsx": {
+    "mtime": 1796647616.2465296,
+    "ast_hash": "c9b81b4f5e833dfb685c34d8b24722da",
+    "semantic_hash": ""
+  },
+  "src/components/xmas/Snow.jsx": {
+    "mtime": 1796647616.0492587,
+    "ast_hash": "d7b2abb367f0b56c344ec812ec299e6c",
+    "semantic_hash": ""
+  },
+  "src/components/xmas/Snowflake.jsx": {
+    "mtime": 1796647616.6190562,
+    "ast_hash": "2ca421e064cc1bb1233c5a1b9ace8636",
+    "semantic_hash": ""
+  },
+  "src/components/xmas/index.js": {
+    "mtime": 1796647616.8124871,
+    "ast_hash": "4a1b1f2e8740958114c8b0ff21f9ff40",
     "semantic_hash": ""
   }
 }
